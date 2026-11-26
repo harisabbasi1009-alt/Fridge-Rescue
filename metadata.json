@@ -1,0 +1,6 @@
+{
+  "name": "Fridge Rescue",
+  "description": "Know what's about to go bad, and know exactly what to cook with it. Receipt scanning, USDA FoodKeeper shelf-life tracking, and rescue recipes.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
